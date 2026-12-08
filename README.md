@@ -2,6 +2,15 @@
 
 A two-player chess board built with React and TypeScript. Play on the same device, or play an opponent who uses the board or the REST API.
 
+## Roadmap
+
+1. **Awareness.** Share a short demo of Chess Table with chess communities and gather feedback from early players.
+2. **Users, permissions, and login.** Add accounts and sign-in. Define who can join, view, and make moves in each game.
+3. **Public games.** Let players create and discover public games, join open seats, and watch games in progress.
+4. **Public game chat.** Add a chat to each public game with basic reporting and moderation.
+5. **Followers and friends.** Let players follow others and send or accept friend requests.
+6. **Share a game strategy.** Let players annotate positions and alternative moves, then share the analysis with a link.
+
 ## Quick start
 
 Install Node.js 22 or newer, then run these commands from the project directory.
