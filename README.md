@@ -7,7 +7,9 @@ A two-player chess board built with React and TypeScript. Play on the same devic
 - [x] **Local two-player chess.** Play on a shared board with legal moves and move history.
 - [x] **Online games by ID.** Play from two browsers or against an opponent using the REST API.
 - [ ] **Awareness.** Share a short demo of Chess Table with chess communities and gather feedback from early players.
-- [ ] **Users, permissions, and login.** Add accounts and sign-in. Define who can join, view, and make moves in each game.
+- [ ] **Users, permissions, and login.**
+  - [ ] **Accounts and sign-in with GitHub and Google.** The local prototype has been tested with mock provider responses. Configure both providers and verify sign-in with real accounts.
+  - [ ] **Game permissions.** Link player seats to accounts and define who can join, view, and make moves in each game.
 - [ ] **Public games.** Let players create and discover public games, join open seats, and watch games in progress.
 - [ ] **Public game chat.** Add a chat to each public game with basic reporting and moderation.
 - [ ] **Followers and friends.** Let players follow others and send or accept friend requests.
